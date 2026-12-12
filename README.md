@@ -69,4 +69,7 @@ node validate.mjs            # every personas/*.persona
 node --test validate.test.mjs # the validator's own tests
 ```
 
+The engine under browseML has its own argument: [the bankML thesis](https://rage.pythai.net/bankml-thesis/), exact first and fast second; its
+`bankml.persona` knows it by that address.
+
 Used by [browseML](https://github.com/browseML/browseML) (`web/browseml.persona`). Licence: `MIT OR Apache-2.0`.
